@@ -34,6 +34,12 @@ func _ready() -> void:
 	hitbox.monitoring = false
 	hitbox_offset = hitbox.position
 	add_to_group("player")
+	
+func _input(event: InputEvent) -> void:
+	if Input.is_key_pressed(KEY_R):
+		get_tree().change_scene_to_file("res://TSCN/start.tscn")
+	if Input.is_key_pressed(KEY_F):
+		get_tree().reload_current_scene()
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_echo(): return

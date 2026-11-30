@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bsqow7wt5ltos" path="res://TSCN/exitpoint.tscn" id="4_64rwb"]
 [ext_resource type="PackedScene" uid="uid://b1xeldioittk0" path="res://TSCN/endscene.tscn" id="5_p5uqc"]
 [ext_resource type="PackedScene" uid="uid://b2dtk1dg52y1t" path="res://TSCN/slime.tscn" id="6_c14y5"]
+[ext_resource type="FontFile" uid="uid://d17stwwehmkwd" path="res://ASSETS/fonts/Square-Black.ttf" id="7_7bxtu"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_64rwb"]
 texture = ExtResource("1_gba10")
@@ -1692,3 +1693,19 @@ position = Vector2(811, 123)
 
 [node name="slime7" parent="." unique_id=2131055449 instance=ExtResource("6_c14y5")]
 position = Vector2(149, 274)
+
+[node name="Label" type="Label" parent="." unique_id=1537374898]
+visible = false
+offset_right = 40.0
+offset_bottom = 23.0
+text = "next level (full camera 2d ke sath , sabhi slime ko marna h tabhi exit hoga vrna nhi"
+
+[node name="Label3" type="Label" parent="." unique_id=337930954]
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 33.0
+offset_bottom = 14.0
+theme_override_colors/font_color = Color(0.81240565, 0.8124055, 0.8124055, 1)
+theme_override_fonts/font = ExtResource("7_7bxtu")
+theme_override_font_sizes/font_size = 10
+text = "LEVEL 6"

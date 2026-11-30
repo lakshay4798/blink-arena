@@ -17,5 +17,24 @@ func _on_startbutton_pressed() -> void:
 	#if button.is_hovered():
 		#button.add_theme_color_override("font_color")
 	click.play()
-	await get_tree().create_timer(0.25).timeout
+	await get_tree().create_timer(0.2).timeout
 	get_tree().change_scene_to_file("res://TSCN/main.tscn")
+
+
+func _on_quitbutton_pressed() -> void:
+	click.play()
+	await get_tree().create_timer(0.2).timeout
+	$info.visible = true
+	
+
+
+func _input(event: InputEvent) -> void:
+	if Input.is_key_pressed(KEY_Q):
+		$TextureRect.visible = true
+		
+
+
+func _on_button_pressed() -> void:
+	click.play()
+	await get_tree().create_timer(0.2).timeout
+	get_tree().change_scene_to_file("res://TSCN/start.tscn")

@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://b0lhg8fw5lqbr" path="res://TSCN/player.tscn" id="2_vuppm"]
 [ext_resource type="Texture2D" uid="uid://bqxqc5va247tl" path="res://ASSETS/Walls/mainlevbuild.png" id="3_vuppm"]
 [ext_resource type="PackedScene" uid="uid://bsqow7wt5ltos" path="res://TSCN/exitpoint.tscn" id="4_sqqdj"]
+[ext_resource type="FontFile" uid="uid://d17stwwehmkwd" path="res://ASSETS/fonts/Square-Black.ttf" id="6_tb5fe"]
 [ext_resource type="PackedScene" uid="uid://b2dtk1dg52y1t" path="res://TSCN/slime.tscn" id="6_wt7wa"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1m2o5"]
@@ -1716,14 +1717,12 @@ text = "there's a secret way to go"
 position = Vector2(63, 73)
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1891448285]
-visible = false
 position = Vector2(1, 1)
 color = Color(0.101608075, 0.10161439, 0.13567609, 1)
 
 [node name="exitpoint" parent="." unique_id=639755335 instance=ExtResource("4_sqqdj")]
 position = Vector2(787.00006, 587)
 scale = Vector2(0.5, 1.93)
-next_scene = null
 
 [node name="slime" parent="." unique_id=841777239 instance=ExtResource("6_wt7wa")]
 position = Vector2(507, 601)
@@ -1748,3 +1747,13 @@ position = Vector2(225, 498)
 
 [node name="slime7" parent="." unique_id=972281867 instance=ExtResource("6_wt7wa")]
 position = Vector2(926, 334)
+
+[node name="Label3" type="Label" parent="." unique_id=975765990]
+offset_left = 2.0
+offset_top = 2.0
+offset_right = 32.0
+offset_bottom = 13.0
+theme_override_colors/font_color = Color(0.81240565, 0.8124055, 0.8124055, 1)
+theme_override_fonts/font = ExtResource("6_tb5fe")
+theme_override_font_sizes/font_size = 10
+text = "LEVEL 5"

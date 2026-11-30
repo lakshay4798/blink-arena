@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://b2dtk1dg52y1t" path="res://TSCN/slime.tscn" id="5_gcmrh"]
 [ext_resource type="Script" uid="uid://buyw1m7ejuy5h" path="res://SCRIPTS/death.gd" id="6_ogoxk"]
 [ext_resource type="AudioStream" uid="uid://bcv16uh577m0t" path="res://ASSETS/Sounds/death.mp3" id="7_q4p24"]
+[ext_resource type="FontFile" uid="uid://d17stwwehmkwd" path="res://ASSETS/fonts/Square-Black.ttf" id="8_q4p24"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_88re3"]
 texture = ExtResource("1_m7iev")
@@ -940,7 +941,6 @@ scale = Vector2(0.6, 1)
 next_scene = ExtResource("4_gcmrh")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=322064905]
-visible = false
 position = Vector2(1, 1)
 color = Color(0.101608075, 0.10161439, 0.13567609, 1)
 
@@ -980,12 +980,22 @@ shape = SubResource("SegmentShape2D_wu405")
 stream = ExtResource("7_q4p24")
 
 [node name="Label" type="Label" parent="." unique_id=1899518796]
-offset_left = 529.0
+offset_left = 528.0
 offset_top = -1.0
-offset_right = 569.0
+offset_right = 590.0
 offset_bottom = 22.0
 theme_override_colors/font_color = Color(0.3682315, 0.32755947, 0.50407356, 1)
 theme_override_font_sizes/font_size = 10
-text = "Find"
+text = "Find the way"
+
+[node name="Label2" type="Label" parent="." unique_id=767706856]
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 34.0
+offset_bottom = 15.0
+theme_override_colors/font_color = Color(0.81240565, 0.8124055, 0.8124055, 1)
+theme_override_fonts/font = ExtResource("8_q4p24")
+theme_override_font_sizes/font_size = 10
+text = "LEVEL 4"
 
 [connection signal="body_entered" from="death" to="death" method="_on_body_entered"]

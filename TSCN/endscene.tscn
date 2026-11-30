@@ -1,17 +1,31 @@
 [gd_scene format=3 uid="uid://b1xeldioittk0"]
 
-[node name="Control" type="Control" unique_id=303442180]
+[ext_resource type="Script" uid="uid://dloatfgjsnvjf" path="res://SCRIPTS/endscene.gd" id="1_pxjd1"]
+[ext_resource type="FontFile" uid="uid://d17stwwehmkwd" path="res://ASSETS/fonts/Square-Black.ttf" id="1_qec0m"]
+[ext_resource type="AudioStream" uid="uid://b3so0to5cyex5" path="res://ASSETS/Sounds/mixkit-mouse-click-close-1113.wav" id="3_wbq4x"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qec0m"]
+bg_color = Color(0, 0, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7dkss"]
+bg_color = Color(1, 1, 1, 1)
+
+[node name="endscene" type="Control" unique_id=303442180]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_pxjd1")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=119701894]
 layout_mode = 0
-offset_right = 1072.0
-offset_bottom = 640.0
+offset_left = -33.000008
+offset_top = 926.00006
+offset_right = 1039.0
+offset_bottom = 2050.5547
+rotation = -1.5709805
 color = Color(0, 0, 0, 1)
 
 [node name="Label" type="Label" parent="." unique_id=678176829]
@@ -38,9 +52,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = 172.0
-offset_top = 23.0
+offset_top = 27.0
 offset_right = 894.0
-offset_bottom = 51.0
+offset_bottom = 55.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 15
@@ -54,9 +68,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = 174.0
-offset_top = 45.0
+offset_top = 48.0
 offset_right = 896.0
-offset_bottom = 73.0
+offset_bottom = 76.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 15
@@ -77,3 +91,22 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 20
 text = "Made by LAKSHAY"
+
+[node name="Button" type="Button" parent="." unique_id=1139828811]
+visible = false
+layout_mode = 0
+offset_left = 515.0
+offset_top = 355.0
+offset_right = 551.0
+offset_bottom = 383.0
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("1_qec0m")
+theme_override_styles/normal = SubResource("StyleBoxFlat_qec0m")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_7dkss")
+text = "QUIT"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1896832307]
+stream = ExtResource("3_wbq4x")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
